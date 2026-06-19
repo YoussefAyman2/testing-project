@@ -4,7 +4,7 @@ import cors from "cors";
 import dotenv from "dotenv";
 import router from "./routes/productRoutes.js";
 
-dotenv.config();
+dotenv.config({ path: "./config.env" });
 
 const app = express();
 
